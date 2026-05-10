@@ -1,0 +1,16 @@
+Components
+Client (Browser) → dito gumagamit user (Chrome, Edge)
+Frontend → design/UI ng website
+Backend → server na nagpo-process data
+Database (MongoDB) → storage ng impormasyon
+
+
+
+FLOW:
+Client/Browser
+      ↓
+Frontend (UI)
+      ↓
+Backend (Server)
+      ↓
+Database (MongoDB)
